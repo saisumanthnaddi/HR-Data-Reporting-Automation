@@ -1,0 +1,62 @@
+# HR Data Reporting Automation Configuration
+
+# Directory Configuration
+input_directory: data/raw/
+output_directory: data/processed/
+
+# Date Format Configuration
+date_format: "%Y-%m-%d"
+
+# Column Mapping Configuration
+# Maps various possible column names to standardized names
+column_mapping:
+  Employee_ID:
+    - Employee_ID
+    - Employee ID
+    - EmpID
+    - ID
+  Employee_Name:
+    - Employee_Name
+    - Employee Name
+    - Name
+    - EmpName
+  Training_Name:
+    - Training_Name
+    - Training Name
+    - Training
+    - Course
+    - Course Name
+  Training_Date:
+    - Training_Date
+    - Training Date
+    - Date
+    - Date of Training
+    - Session Date
+  Attendance_Status:
+    - Attendance_Status
+    - Attendance Status
+    - Status
+    - Attendance
+    - Present/Absent
+  Department:
+    - Department
+    - Dept
+    - Division
+    - Team
+  Training_Duration:
+    - Training_Duration
+    - Duration
+    - Hours
+    - Duration (Hours)
+    - Duration Hours
+
+# Report Configuration
+report_settings:
+  include_charts: true
+  decimal_places: 2
+  date_range_filter: false
+
+# Logging Configuration
+logging:
+  level: INFO
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
